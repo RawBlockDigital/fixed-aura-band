@@ -1,0 +1,100 @@
+{
+  "hero": {
+    "badge": "New",
+    "title": "Aura Band",
+    "subtitle": "Health monitoring. Reinvented.",
+    "cta_primary": "Buy",
+    "cta_secondary": "Watch the film",
+    "image": "/aura_band_product.png"
+  },
+  "setup": {
+    "title": "Simple to start.",
+    "subtitle": "Everything you need is right in the box. Just pair and go.",
+    "steps": [
+      {
+        "icon": "Battery",
+        "title": "Power up.",
+        "description": "Connect the magnetic charger. A pulsing white light means it's waking up."
+      },
+      {
+        "icon": "Bluetooth",
+        "title": "Connect.",
+        "description": "Open the Aura App and bring your band close. It's that easy."
+      }
+    ]
+  },
+  "wearing": {
+    "title": "Designed for comfort.",
+    "description": "Wear it one finger's width above your wrist bone. The sensors need to be close, but the band should feel like it's barely there.",
+    "points": [
+      "Skin-friendly silicone",
+      "9mm ultra-slim profile",
+      "Breathable design"
+    ],
+    "image": "/aura_band_product.png"
+  },
+  "features": {
+    "title": "Know your body.",
+    "subtitle": "Advanced sensors. Actionable insights.",
+    "items": [
+      {
+        "id": "heart",
+        "title": "Heart Rate",
+        "description": "24/7 monitoring keeps you in tune with your most vital muscle.",
+        "icon": "Heart",
+        "color": "text-red-500"
+      },
+      {
+        "id": "sleep",
+        "title": "Sleep",
+        "description": "Track Light, Deep, and REM stages.",
+        "icon": "Moon",
+        "color": "text-indigo-400"
+      },
+      {
+        "id": "spo2",
+        "title": "Blood Oxygen",
+        "description": "Measure your SpO2 levels on demand.",
+        "icon": "Droplets",
+        "color": "text-blue-400"
+      },
+      {
+        "id": "activity",
+        "title": "Activity",
+        "description": "Every step, every calorie, every move counts towards your goals.",
+        "icon": "Activity",
+        "color": "text-green-500"
+      }
+    ]
+  },
+  "app": {
+    "badge": "Aura App",
+    "title": "Your health data. Beautifully organized.",
+    "description": "The Aura App takes complex data and turns it into simple, understandable trends. See the big picture of your health.",
+    "image": "/aura_band_product.png"
+  },
+  "specs": {
+    "title": "Tech Specs",
+    "items": [
+      { "label": "Size & Weight", "value": "Height: 9mm\nWeight: 24g" },
+      { "label": "Material", "value": "Hypoallergenic Silicone\nAerospace-grade Aluminum Clasp" },
+      { "label": "Connectivity", "value": "Bluetooth 5.0 LE" },
+      { "label": "Battery", "value": "Up to 7 days battery life\nMagnetic charging" },
+      { "label": "Water Resistance", "value": "IP67 Water Resistant" },
+      { "label": "Compatibility", "value": "iOS 14 or later\nAndroid 10 or later" }
+    ]
+  },
+  "footer": {
+    "disclaimers": [
+      "1. Battery life varies by use and configuration.",
+      "2. Aura Band is not a medical device. Consult a doctor for medical advice."
+    ],
+    "copyright": "Copyright © 2026 Aura Inc. All rights reserved.",
+    "links": [
+      { "label": "Privacy Policy", "url": "#" },
+      { "label": "Terms of Use", "url": "#" },
+      { "label": "Sales and Refunds", "url": "#" },
+      { "label": "Site Map", "url": "#" }
+    ]
+  }
+}

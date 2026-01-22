@@ -1,0 +1,70 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "client/public/images"
+public_folder: "/images"
+
+collections:
+  - name: "pages"
+    label: "Pages"
+    files:
+      - file: "client/src/content.json"
+        label: "Home Page"
+        name: "home"
+        fields:
+          - {label: "Hero Section", name: "hero", widget: "object", fields: [
+              {label: "Badge", name: "badge", widget: "string"},
+              {label: "Title", name: "title", widget: "string"},
+              {label: "Subtitle", name: "subtitle", widget: "string"},
+              {label: "Primary Button", name: "cta_primary", widget: "string"},
+              {label: "Secondary Button", name: "cta_secondary", widget: "string"},
+              {label: "Hero Image", name: "image", widget: "image"}
+            ]}
+          - {label: "Setup Section", name: "setup", widget: "object", fields: [
+              {label: "Title", name: "title", widget: "string"},
+              {label: "Subtitle", name: "subtitle", widget: "string"},
+              {label: "Steps", name: "steps", widget: "list", fields: [
+                {label: "Icon Name (Battery, Bluetooth)", name: "icon", widget: "string"},
+                {label: "Title", name: "title", widget: "string"},
+                {label: "Description", name: "description", widget: "text"}
+              ]}
+            ]}
+          - {label: "Wearing Guide", name: "wearing", widget: "object", fields: [
+              {label: "Title", name: "title", widget: "string"},
+              {label: "Description", name: "description", widget: "text"},
+              {label: "Key Points", name: "points", widget: "list"},
+              {label: "Image", name: "image", widget: "image"}
+            ]}
+          - {label: "Features Section", name: "features", widget: "object", fields: [
+              {label: "Title", name: "title", widget: "string"},
+              {label: "Subtitle", name: "subtitle", widget: "string"},
+              {label: "Feature Items", name: "items", widget: "list", fields: [
+                {label: "ID", name: "id", widget: "string"},
+                {label: "Title", name: "title", widget: "string"},
+                {label: "Description", name: "description", widget: "text"},
+                {label: "Icon Name", name: "icon", widget: "string"},
+                {label: "Color Class (Tailwind)", name: "color", widget: "string"}
+              ]}
+            ]}
+          - {label: "App Section", name: "app", widget: "object", fields: [
+              {label: "Badge", name: "badge", widget: "string"},
+              {label: "Title", name: "title", widget: "string"},
+              {label: "Description", name: "description", widget: "text"},
+              {label: "App Image", name: "image", widget: "image"}
+            ]}
+          - {label: "Tech Specs", name: "specs", widget: "object", fields: [
+              {label: "Title", name: "title", widget: "string"},
+              {label: "Specifications", name: "items", widget: "list", fields: [
+                {label: "Label", name: "label", widget: "string"},
+                {label: "Value", name: "value", widget: "text"}
+              ]}
+            ]}
+          - {label: "Footer", name: "footer", widget: "object", fields: [
+              {label: "Disclaimers", name: "disclaimers", widget: "list"},
+              {label: "Copyright", name: "copyright", widget: "string"},
+              {label: "Links", name: "links", widget: "list", fields: [
+                {label: "Label", name: "label", widget: "string"},
+                {label: "URL", name: "url", widget: "string"}
+              ]}
+            ]}
